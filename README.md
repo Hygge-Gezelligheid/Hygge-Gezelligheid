@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Yicheng Lin
 
-<!--
-**Hygge-Gezelligheid/Hygge-Gezelligheid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Undergraduate at Tsinghua University (Class of 2029).
 
-Here are some ideas to get you started:
+I’m interested in AI systems, agent infrastructure, virtualization, and storage systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open source
+
+- Contributor to [AgentENV](https://github.com/kvcache-ai/AgentENV), a Firecracker-based platform for running agent environments at scale.
+- Co-authored [AgentENV’s initial open-source release](https://github.com/kvcache-ai/AgentENV/commit/8f028b1369a4ce9a66d140174d0a646e72398517).
+
+## Current focus
+
+- Firecracker microVMs and agent environments
+- Snapshotting and high-performance I/O
+- Open-source systems engineering
