@@ -7,7 +7,6 @@ I’m interested in AI systems, agent infrastructure, virtualization, and storag
 ## Open source
 
 - Contributor to [AgentENV](https://github.com/kvcache-ai/AgentENV), a Firecracker-based platform for running agent environments at scale.
-- Co-authored [AgentENV’s initial open-source release](https://github.com/kvcache-ai/AgentENV/commit/8f028b1369a4ce9a66d140174d0a646e72398517).
 
 ## Current focus
 
